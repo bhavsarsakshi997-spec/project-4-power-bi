@@ -208,10 +208,7 @@ A typical Power BI analytics workflow for this project can be documented in the 
 
 ## 1. Executive HR Summary Dashboard
 
-<img width="1265" height="715" alt="Screenshot 2026-12-23 091606" src="https://github.com/user-attachments/assets/fe8acc25-4c73-4136-8b68-b5fd18dfc828" />
 
-
-![Executive HR Summary Dashboard](images/01-executive-summary.webp)
 
 ### 🎯 Purpose
 
