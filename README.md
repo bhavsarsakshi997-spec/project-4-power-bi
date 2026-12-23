@@ -208,7 +208,8 @@ A typical Power BI analytics workflow for this project can be documented in the 
 
 ## 1. Executive HR Summary Dashboard
 
-<img src="images/head1.svg" width="100%" alt="Page 1 banner">
+<img width="1265" height="715" alt="Screenshot 2026-12-23 091606" src="https://github.com/user-attachments/assets/fe8acc25-4c73-4136-8b68-b5fd18dfc828" />
+
 
 ![Executive HR Summary Dashboard](images/01-executive-summary.webp)
 
@@ -273,9 +274,9 @@ Leadership can use this page to identify which HR indicators are changing, compa
 
 ## 2. Performance & Promotion Analytics Dashboard
 
-<img src="images/head2.svg" width="100%" alt="Page 2 banner">
+![Uploading Screenshot 2026-12-23 091827.png…]()
 
-![Performance and Promotion Dashboard](images/02-performance-promotion.webp)
+
 
 ### 🎯 Purpose
 
@@ -356,9 +357,8 @@ HR teams can use the page to review rating patterns, examine promotion activity,
 
 ## 3. Compensation & Salary Analytics Dashboard
 
-<img src="images/head3.svg" width="100%" alt="Page 3 banner">
+<img width="1265" height="720" alt="Screenshot 2026-12-23 091801" src="https://github.com/user-attachments/assets/6dc83447-5ea4-453c-afca-933796bbb862" />
 
-![Compensation and Salary Dashboard](images/03-compensation-salary.webp)
 
 ### 🎯 Purpose
 
@@ -442,9 +442,8 @@ The page can support payroll overview, salary structure review, workforce cost a
 
 ## 4. Attrition & Retention Analysis Dashboard
 
-<img src="images/head4.svg" width="100%" alt="Page 4 banner">
+<img width="1267" height="710" alt="Screenshot 2026-12-23 091704" src="https://github.com/user-attachments/assets/9f50ad6e-d330-449a-8c61-fd51087c7de6" />
 
-![Attrition and Retention Dashboard](images/04-attrition-retention.webp)
 
 ### 🎯 Purpose
 
@@ -528,11 +527,8 @@ HR teams can use this page to identify where exits are concentrated and decide w
 
 ## 5. Workforce Overview Dashboard
 
-<img src="images/head5.svg" width="100%" alt="Page 5 banner">
+<img width="1282" height="712" alt="Screenshot 2026-12-23 091641" src="https://github.com/user-attachments/assets/e032d6ce-2de7-4c6a-bacc-efa11fbd79ba" />
 
-![Workforce Overview Dashboard](images/05-workforce-overview.webp)
-
-### 🎯 Purpose
 
 The Workforce Overview is the primary page for understanding workforce size, active headcount, organizational distribution, location mix, and hiring activity. It provides a starting point for exploring the employee population represented in the report.
 
@@ -711,7 +707,8 @@ The dashboard's actual data model should be explained from the Power BI Model vi
 
 **Add the Power BI Model view screenshot to:** `images/data-model.png`
 
-![Power BI Data Model — add screenshot](images/data-model.png)
+<img width="895" height="718" alt="Screenshot 2026-12-23 092219" src="https://github.com/user-attachments/assets/da3b0354-0a86-491f-a32d-4662af79e2f9" />
+
 
 ### Model Documentation to Complete
 
