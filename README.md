@@ -204,92 +204,29 @@ A typical Power BI analytics workflow for this project can be documented in the 
 - Review text size, chart labels, accessibility, and screen fit.
 - Confirm that sensitive employee information is not exposed in screenshots or published files.
 
+
+<img width="1265" height="715" alt="Screenshot 2026-12-23 091606" src="https://github.com/user-attachments/assets/bd1fb512-7505-410f-ad8c-2e57bc2d3c7d" />
+
 ## 📊 Dashboard Pages & Full Explanation
 
-## 1. Executive HR Summary Dashboard
+## 2. Attrition & Retention Analysis Dashboard
 
-
-
-### 🎯 Purpose
-
-The Executive HR Summary is designed as a leadership-facing overview. It combines selected workforce, attrition, compensation, promotion, and talent indicators into one page. A manager can scan the main KPI cards, review organizational comparisons, and then move to a detailed page when a metric needs more investigation.
-
-<details>
-<summary><b>📌 KPI Cards</b> (click to open)</summary>
-
-
-| KPI | Meaning | How to Interpret It |
-|---|---|---|
-| Total Employees | Total workforce count represented by the report | Gives a high-level view of workforce size; verify whether it includes active and inactive records |
-| Attrition Rate | Reported share of workforce exits | A higher rate may warrant deeper analysis by department, tenure, role, or period |
-| Average Salary (LPA) | Average salary in lakh per annum for the selected population | Compare with median and group-level values to understand salary distribution |
-| Promotion Rate | Reported proportion of employees promoted | Review alongside eligibility, job level, time period, and employee population |
-| High Performers | Count of employees meeting the report's high-performer definition | Check the rating threshold and time window used for classification |
-
-
-</details>
-
-<details>
-<summary><b>📊 Visuals and Their Business Purpose</b> (click to open)</summary>
-
-
-**Employee Lifecycle Funnel**
-
-The funnel presents stages such as Applicants, Interviews, Offers, Joined, and Retained/Active employees. It gives a visual overview of movement through the hiring pipeline. The conversion percentages between stages can help identify where the pipeline narrows. Funnel values must be checked to confirm that the stages use a consistent cohort and time period; otherwise, conversion rates may not be directly comparable.
-
-**Workforce Cost by Department**
-
-The treemap compares workforce cost across department groups. Larger blocks represent larger values in the visual's chosen measure. It helps identify which departments account for a greater share of total cost, but a large block does not automatically indicate inefficiency—it may simply reflect a larger team or different job mix.
-
-**Attrition Rate vs. Average Salary**
-
-The scatter plot places departments against two measures: attrition rate and average salary. It can help users explore whether departments with different salary levels also show different exit patterns. The chart is exploratory; correlation does not establish that salary causes attrition. Department size, role mix, tenure, workload, location, and other factors may influence the pattern.
-
-**Employee Distribution by Location**
-
-The map presents workforce distribution across selected locations. It supports regional planning and helps show where employees are concentrated. Confirm that map values represent headcount or the stated metric, and that location names are correctly geocoded.
-
-**Department Health Scorecard**
-
-The scorecard combines measures such as attrition, average salary, average performance rating, promotion rate, training completion, and a health score. It makes department-level comparison easier. The meaning and calculation of any composite health score should be documented; a score should not be treated as an objective judgement about a department without a transparent methodology.
-
-**Executive Insights Strip**
-
-The insight strip summarizes selected report observations, such as workforce growth, attrition movement, salary change, promotion activity, high-performer count, and training completion. Each statement should be dynamically tied to the report or validated against the current dataset before being presented as a fact.
-
-
-</details>
-
-<details>
-<summary><b>💼 Executive Use Case</b> (click to open)</summary>
-
-
-Leadership can use this page to identify which HR indicators are changing, compare departments at a high level, and decide where a deeper review is needed. The detailed dashboard pages provide the supporting analysis.
-
-
-</details>
-
-## 2. Performance & Promotion Analytics Dashboard
-
-![Uploading Screenshot 2026-12-23 091827.png…]()
-
-
+<img width="1267" height="710" alt="Screenshot 2026-12-23 091704" src="https://github.com/user-attachments/assets/683a0e64-83f4-4045-8919-ee8d4442ec85" />
 
 ### 🎯 Purpose
 
-This page focuses on employee performance, promotion activity, high performers, and training participation. It is intended to help HR and management review talent patterns and development activity across departments, locations, grades, and business units.
+This page explores employee exits and workforce retention. It allows users to compare attrition patterns by department, age group, gender category, location, and time, helping identify areas that may need deeper review.
 
 <details>
 <summary><b>🔎 Filters Shown</b> (click to open)</summary>
 
 
+- Year
 - Department
 - Location
-- Grade
-- Business Unit
+- Job Role
+- Gender
 - Clear Filters control
-
-The visible filters allow the report user to focus the analysis on a selected organizational segment. Confirm whether the filters apply only to this page or are synchronized across the report.
 
 
 </details>
@@ -300,10 +237,10 @@ The visible filters allow the report user to focus the analysis on a selected or
 
 | KPI | Meaning | Analytical Value |
 |---|---|---|
-| Average Performance Rating | Mean performance rating in the selected population | Summarizes the overall rating level; distribution and rating policy are also important |
-| Promotion Rate | Percentage of employees promoted under the report definition | Supports comparison of promotion activity across groups |
-| High Performers | Number of employees classified in the high-performer group | Shows the size of the reported top-performance segment |
-| Training Completion % | Percentage of training completion | Indicates reported learning completion, not necessarily learning effectiveness |
+| Total Attritions | Count of employee exits in the selected reporting context | Indicates the number of recorded exits; interpret alongside workforce size |
+| Attrition Rate | Exit percentage calculated by the report | Enables comparison when the denominator and period are consistent |
+| Retention Rate | Retained percentage under the report's definition | Provides a complementary view of workforce continuity |
+| Average Exit Tenure | Average time in service for employees who left | Helps examine whether exits are concentrated at particular tenure stages |
 
 
 </details>
@@ -312,49 +249,55 @@ The visible filters allow the report user to focus the analysis on a selected or
 <summary><b>📊 Visuals and Their Business Purpose</b> (click to open)</summary>
 
 
-**Performance Rating Distribution**
+**Attrition by Department**
 
-The column chart displays employee counts across performance rating levels. It helps reveal whether ratings are concentrated in particular categories or spread across the scale. Rating distributions should be reviewed with the organization's performance framework and review process in mind.
+The bar chart compares exit counts by department. It helps identify where the largest number of exits is recorded. Counts alone do not show risk: department headcount should also be considered, and rates may be more informative for comparing differently sized departments.
 
-**Promotions by Department**
+**Attrition by Age Group**
 
-The horizontal bar chart compares promotion counts across departments. It makes it easy to see where the report records more or fewer promotions. Counts should ideally be viewed alongside department headcount and promotion eligibility, since larger teams may naturally produce more promotions.
+The chart groups exits into age bands. It can show how exit counts are distributed across the displayed age categories. Age-based differences require careful interpretation and should not be used to stereotype employees or make employment decisions.
 
-**Training Completion Analysis**
+**Attrition Trend**
 
-The donut chart divides training activity into completed and pending categories. It provides a quick view of completion progress. Completion alone does not measure course quality, knowledge retention, or job impact; those require additional information.
+The line chart shows recorded attrition counts over months or quarters. It helps review changes over time, including increases, decreases, or recurring patterns. Check whether the visual uses counts, rates, or a rolling period, and whether the reporting period is complete.
 
-**Performance by Location (High Performers)**
+**Attrition by Gender**
 
-The map presents high-performer counts or the performance measure shown for each location. It can support location-level talent distribution analysis. Validate location-level sample sizes before comparing regions.
+The donut chart presents the exit distribution across gender categories in the dataset. It is a descriptive breakdown, not a direct comparison of attrition risk unless it uses appropriate group-specific denominators.
 
-**Promotion Trend**
+**Attrition by Location (Map)**
 
-The line chart displays promotion activity over time. It helps users observe monthly or quarterly changes, peaks, and quieter periods. The reporting period and whether the trend shows counts or rates should be stated clearly.
+The map displays attrition-related values across locations. It can support regional comparison and follow-up analysis. A location with more exits may also have a larger workforce, so headcount and rates should be considered together.
 
-**Talent Scorecard — Department to Team Drill-Down**
+**High-Risk Employee Segment Analysis**
 
-The table groups data by department and team and includes measures such as employee count, average rating, promotions, promotion rate, training completion, high-performer count, and high-performer percentage. It is useful for detailed comparison and can support follow-up questions about teams or departments. Interpret the values with appropriate context and avoid making individual employment decisions based solely on aggregate dashboard metrics.
+The treemap divides selected employee segments into blocks, with size or color representing the displayed attrition-related measure. It can help identify segments that merit investigation. The dashboard's segment labels and metric definition should be verified; the visualization should not be treated as an individual employee risk prediction unless a validated model and appropriate governance exist.
+
+**Attrition Detail by Department**
+
+The table compares department-level attrition measures and may include attrition count, attrition rate, average exit tenure, and changes versus a previous period. It provides a more precise reference for department comparisons and supports checking the charts.
 
 **Key Insights Panel**
 
-The panel summarizes observations about rating changes, promotion rates, training completion, location-level high-performer counts, and high-performer growth. Validate the insight text and time comparisons against the actual report measures.
+The panel summarizes selected patterns such as changes in attrition rate, department-level exit counts, age-group distribution, location observations, and tenure changes. Confirm the calculations and time comparisons before presenting these as final findings.
 
 
 </details>
 
 <details>
-<summary><b>💼 Performance & Promotion Use Case</b> (click to open)</summary>
+<summary><b>💼 Attrition & Retention Use Case</b> (click to open)</summary>
 
 
-HR teams can use the page to review rating patterns, examine promotion activity, monitor learning participation, and identify where additional context or process review may be useful. It can inform talent development conversations but should not replace fair, transparent, and human-reviewed performance processes.
+HR teams can use this page to identify where exits are concentrated and decide which additional questions to investigate—for example, onboarding, role expectations, manager support, career progression, compensation, workload, or employee experience. These are possible investigation areas, not causes established by the charts.
 
 
 </details>
 
+
+
 ## 3. Compensation & Salary Analytics Dashboard
 
-<img width="1265" height="720" alt="Screenshot 2026-12-23 091801" src="https://github.com/user-attachments/assets/6dc83447-5ea4-453c-afca-933796bbb862" />
+<img width="1265" height="720" alt="Screenshot 2026-12-23 091801" src="https://github.com/user-attachments/assets/6c651746-2f78-4523-97cf-d37273522b98" />
 
 
 ### 🎯 Purpose
@@ -437,25 +380,26 @@ The page can support payroll overview, salary structure review, workforce cost a
 
 </details>
 
-## 4. Attrition & Retention Analysis Dashboard
+## 4. Performance & Promotion Analytics Dashboard
 
-<img width="1267" height="710" alt="Screenshot 2026-12-23 091704" src="https://github.com/user-attachments/assets/9f50ad6e-d330-449a-8c61-fd51087c7de6" />
+<img width="1268" height="717" alt="Screenshot 2026-12-23 091827" src="https://github.com/user-attachments/assets/a3a32409-51d1-4316-8eee-1e51882b43e5" />
 
 
 ### 🎯 Purpose
 
-This page explores employee exits and workforce retention. It allows users to compare attrition patterns by department, age group, gender category, location, and time, helping identify areas that may need deeper review.
+This page focuses on employee performance, promotion activity, high performers, and training participation. It is intended to help HR and management review talent patterns and development activity across departments, locations, grades, and business units.
 
 <details>
 <summary><b>🔎 Filters Shown</b> (click to open)</summary>
 
 
-- Year
 - Department
 - Location
-- Job Role
-- Gender
+- Grade
+- Business Unit
 - Clear Filters control
+
+The visible filters allow the report user to focus the analysis on a selected organizational segment. Confirm whether the filters apply only to this page or are synchronized across the report.
 
 
 </details>
@@ -466,10 +410,10 @@ This page explores employee exits and workforce retention. It allows users to co
 
 | KPI | Meaning | Analytical Value |
 |---|---|---|
-| Total Attritions | Count of employee exits in the selected reporting context | Indicates the number of recorded exits; interpret alongside workforce size |
-| Attrition Rate | Exit percentage calculated by the report | Enables comparison when the denominator and period are consistent |
-| Retention Rate | Retained percentage under the report's definition | Provides a complementary view of workforce continuity |
-| Average Exit Tenure | Average time in service for employees who left | Helps examine whether exits are concentrated at particular tenure stages |
+| Average Performance Rating | Mean performance rating in the selected population | Summarizes the overall rating level; distribution and rating policy are also important |
+| Promotion Rate | Percentage of employees promoted under the report definition | Supports comparison of promotion activity across groups |
+| High Performers | Number of employees classified in the high-performer group | Shows the size of the reported top-performance segment |
+| Training Completion % | Percentage of training completion | Indicates reported learning completion, not necessarily learning effectiveness |
 
 
 </details>
@@ -478,53 +422,49 @@ This page explores employee exits and workforce retention. It allows users to co
 <summary><b>📊 Visuals and Their Business Purpose</b> (click to open)</summary>
 
 
-**Attrition by Department**
+**Performance Rating Distribution**
 
-The bar chart compares exit counts by department. It helps identify where the largest number of exits is recorded. Counts alone do not show risk: department headcount should also be considered, and rates may be more informative for comparing differently sized departments.
+The column chart displays employee counts across performance rating levels. It helps reveal whether ratings are concentrated in particular categories or spread across the scale. Rating distributions should be reviewed with the organization's performance framework and review process in mind.
 
-**Attrition by Age Group**
+**Promotions by Department**
 
-The chart groups exits into age bands. It can show how exit counts are distributed across the displayed age categories. Age-based differences require careful interpretation and should not be used to stereotype employees or make employment decisions.
+The horizontal bar chart compares promotion counts across departments. It makes it easy to see where the report records more or fewer promotions. Counts should ideally be viewed alongside department headcount and promotion eligibility, since larger teams may naturally produce more promotions.
 
-**Attrition Trend**
+**Training Completion Analysis**
 
-The line chart shows recorded attrition counts over months or quarters. It helps review changes over time, including increases, decreases, or recurring patterns. Check whether the visual uses counts, rates, or a rolling period, and whether the reporting period is complete.
+The donut chart divides training activity into completed and pending categories. It provides a quick view of completion progress. Completion alone does not measure course quality, knowledge retention, or job impact; those require additional information.
 
-**Attrition by Gender**
+**Performance by Location (High Performers)**
 
-The donut chart presents the exit distribution across gender categories in the dataset. It is a descriptive breakdown, not a direct comparison of attrition risk unless it uses appropriate group-specific denominators.
+The map presents high-performer counts or the performance measure shown for each location. It can support location-level talent distribution analysis. Validate location-level sample sizes before comparing regions.
 
-**Attrition by Location (Map)**
+**Promotion Trend**
 
-The map displays attrition-related values across locations. It can support regional comparison and follow-up analysis. A location with more exits may also have a larger workforce, so headcount and rates should be considered together.
+The line chart displays promotion activity over time. It helps users observe monthly or quarterly changes, peaks, and quieter periods. The reporting period and whether the trend shows counts or rates should be stated clearly.
 
-**High-Risk Employee Segment Analysis**
+**Talent Scorecard — Department to Team Drill-Down**
 
-The treemap divides selected employee segments into blocks, with size or color representing the displayed attrition-related measure. It can help identify segments that merit investigation. The dashboard's segment labels and metric definition should be verified; the visualization should not be treated as an individual employee risk prediction unless a validated model and appropriate governance exist.
-
-**Attrition Detail by Department**
-
-The table compares department-level attrition measures and may include attrition count, attrition rate, average exit tenure, and changes versus a previous period. It provides a more precise reference for department comparisons and supports checking the charts.
+The table groups data by department and team and includes measures such as employee count, average rating, promotions, promotion rate, training completion, high-performer count, and high-performer percentage. It is useful for detailed comparison and can support follow-up questions about teams or departments. Interpret the values with appropriate context and avoid making individual employment decisions based solely on aggregate dashboard metrics.
 
 **Key Insights Panel**
 
-The panel summarizes selected patterns such as changes in attrition rate, department-level exit counts, age-group distribution, location observations, and tenure changes. Confirm the calculations and time comparisons before presenting these as final findings.
+The panel summarizes observations about rating changes, promotion rates, training completion, location-level high-performer counts, and high-performer growth. Validate the insight text and time comparisons against the actual report measures.
 
 
 </details>
 
 <details>
-<summary><b>💼 Attrition & Retention Use Case</b> (click to open)</summary>
+<summary><b>💼 Performance & Promotion Use Case</b> (click to open)</summary>
 
 
-HR teams can use this page to identify where exits are concentrated and decide which additional questions to investigate—for example, onboarding, role expectations, manager support, career progression, compensation, workload, or employee experience. These are possible investigation areas, not causes established by the charts.
+HR teams can use the page to review rating patterns, examine promotion activity, monitor learning participation, and identify where additional context or process review may be useful. It can inform talent development conversations but should not replace fair, transparent, and human-reviewed performance processes.
 
 
 </details>
 
-## 5. Workforce Overview Dashboard
 
-<img width="1282" height="712" alt="Screenshot 2026-12-23 091641" src="https://github.com/user-attachments/assets/e032d6ce-2de7-4c6a-bacc-efa11fbd79ba" />
+## 5. Workforce Overview Dashboard
+<img width="1272" height="715" alt="Screenshot 2026-12-23 091844" src="https://github.com/user-attachments/assets/e692cc73-eab7-456f-ac3e-49a8ad03a88e" />
 
 
 The Workforce Overview is the primary page for understanding workforce size, active headcount, organizational distribution, location mix, and hiring activity. It provides a starting point for exploring the employee population represented in the report.
@@ -599,9 +539,6 @@ The page can support headcount review, workforce planning, organizational distri
 
 
 </details>
-
-## 🔎 Filters and Interactivity
-
 Slicers shown across the dashboard pages include reporting year, quarter, department, business unit, location, job level, grade, job role, and gender. The exact slicers vary by page.
 
 ### How Filters Help
